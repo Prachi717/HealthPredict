@@ -1,0 +1,2424 @@
+{
+    "panic disorder": {
+        "description": "A type of anxiety disorder characterized by sudden, unexpected episodes of intense fear accompanied by shortness of breath and heart palpitations.",
+        "precautions": [
+            "Avoid stimulants like caffeine, nicotine, and alcohol",
+            "Practice daily deep breathing techniques (e.g., 4-7-8 breathing)",
+            "Maintain a consistent daily sleep schedule"
+        ],
+        "remedies": [
+            "Mindfulness and grounding exercises (5-4-3-2-1 technique)",
+            "Warm chamomile or green tea",
+            "Light daily yoga or physical walking"
+        ],
+        "specialist": "Psychiatrist / Clinical Psychologist"
+    },
+    "panic_disorder": {
+        "description": "A type of anxiety disorder characterized by sudden, unexpected episodes of intense fear accompanied by shortness of breath and heart palpitations.",
+        "precautions": [
+            "Avoid stimulants like caffeine, nicotine, and alcohol",
+            "Practice daily deep breathing techniques (e.g., 4-7-8 breathing)",
+            "Maintain a consistent daily sleep schedule"
+        ],
+        "remedies": [
+            "Mindfulness and grounding exercises (5-4-3-2-1 technique)",
+            "Warm chamomile or green tea",
+            "Light daily yoga or physical walking"
+        ],
+        "specialist": "Psychiatrist / Clinical Psychologist"
+    },
+    "vaginitis": {
+        "description": "Vaginitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of vaginitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "problem during pregnancy": {
+        "description": "Problem During Pregnancy is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of problem during pregnancy symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "problem_during_pregnancy": {
+        "description": "Problem During Pregnancy is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of problem during pregnancy symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute pancreatitis": {
+        "description": "Acute Pancreatitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute pancreatitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute_pancreatitis": {
+        "description": "Acute Pancreatitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute pancreatitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "asthma": {
+        "description": "Asthma is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of asthma symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "infectious gastroenteritis": {
+        "description": "Infectious Gastroenteritis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of infectious gastroenteritis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "infectious_gastroenteritis": {
+        "description": "Infectious Gastroenteritis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of infectious gastroenteritis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute sinusitis": {
+        "description": "Acute Sinusitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute sinusitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute_sinusitis": {
+        "description": "Acute Sinusitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute sinusitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "cornea infection": {
+        "description": "Cornea Infection is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of cornea infection symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "cornea_infection": {
+        "description": "Cornea Infection is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of cornea infection symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "marijuana abuse": {
+        "description": "Marijuana Abuse is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of marijuana abuse symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "marijuana_abuse": {
+        "description": "Marijuana Abuse is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of marijuana abuse symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "bursitis": {
+        "description": "Bursitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of bursitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "actinic keratosis": {
+        "description": "Actinic Keratosis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of actinic keratosis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "actinic_keratosis": {
+        "description": "Actinic Keratosis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of actinic keratosis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "chronic obstructive pulmonary disease (copd)": {
+        "description": "Chronic Obstructive Pulmonary Disease (Copd) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of chronic obstructive pulmonary disease (copd) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "chronic_obstructive_pulmonary_disease_(copd)": {
+        "description": "Chronic Obstructive Pulmonary Disease (Copd) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of chronic obstructive pulmonary disease (copd) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "spondylosis": {
+        "description": "Spondylosis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of spondylosis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "injury to the arm": {
+        "description": "Injury To The Arm is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of injury to the arm symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "injury_to_the_arm": {
+        "description": "Injury To The Arm is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of injury to the arm symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "complex regional pain syndrome": {
+        "description": "Complex Regional Pain Syndrome is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of complex regional pain syndrome symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "complex_regional_pain_syndrome": {
+        "description": "Complex Regional Pain Syndrome is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of complex regional pain syndrome symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "injury to the trunk": {
+        "description": "Injury To The Trunk is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of injury to the trunk symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "injury_to_the_trunk": {
+        "description": "Injury To The Trunk is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of injury to the trunk symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "vulvodynia": {
+        "description": "Vulvodynia is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of vulvodynia symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "concussion": {
+        "description": "Concussion is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of concussion symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "hypoglycemia": {
+        "description": "Hypoglycemia is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of hypoglycemia symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "hiatal hernia": {
+        "description": "Hiatal Hernia is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of hiatal hernia symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "hiatal_hernia": {
+        "description": "Hiatal Hernia is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of hiatal hernia symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "allergy": {
+        "description": "Allergy is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of allergy symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute bronchospasm": {
+        "description": "Acute Bronchospasm is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute bronchospasm symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute_bronchospasm": {
+        "description": "Acute Bronchospasm is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute bronchospasm symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "degenerative disc disease": {
+        "description": "Degenerative Disc Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of degenerative disc disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "degenerative_disc_disease": {
+        "description": "Degenerative Disc Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of degenerative disc disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "pain after an operation": {
+        "description": "Pain After An Operation is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of pain after an operation symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "pain_after_an_operation": {
+        "description": "Pain After An Operation is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of pain after an operation symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "injury to the leg": {
+        "description": "Injury To The Leg is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of injury to the leg symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "injury_to_the_leg": {
+        "description": "Injury To The Leg is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of injury to the leg symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "gout": {
+        "description": "Gout is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of gout symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "otitis media": {
+        "description": "Otitis Media is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of otitis media symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "otitis_media": {
+        "description": "Otitis Media is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of otitis media symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute kidney injury": {
+        "description": "Acute Kidney Injury is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute kidney injury symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute_kidney_injury": {
+        "description": "Acute Kidney Injury is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute kidney injury symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "threatened pregnancy": {
+        "description": "Threatened Pregnancy is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of threatened pregnancy symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "threatened_pregnancy": {
+        "description": "Threatened Pregnancy is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of threatened pregnancy symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "gum disease": {
+        "description": "Gum Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of gum disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "gum_disease": {
+        "description": "Gum Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of gum disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "gastrointestinal hemorrhage": {
+        "description": "Gastrointestinal Hemorrhage is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of gastrointestinal hemorrhage symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "gastrointestinal_hemorrhage": {
+        "description": "Gastrointestinal Hemorrhage is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of gastrointestinal hemorrhage symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "anxiety": {
+        "description": "A mental health condition marked by persistent feelings of worry, nervousness, or apprehension that interfere with daily activities.",
+        "precautions": [
+            "Identify and manage major emotional or environmental stress triggers",
+            "Limit coffee and energy drink consumption",
+            "Establish structured daily routines"
+        ],
+        "remedies": [
+            "Guided daily meditation",
+            "Epsom salt baths for physical relaxation",
+            "Journaling daily thoughts and triggers"
+        ],
+        "specialist": "General Physician / Therapist"
+    },
+    "conjunctivitis due to allergy": {
+        "description": "Conjunctivitis Due To Allergy is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of conjunctivitis due to allergy symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "conjunctivitis_due_to_allergy": {
+        "description": "Conjunctivitis Due To Allergy is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of conjunctivitis due to allergy symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "drug reaction": {
+        "description": "Drug Reaction is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of drug reaction symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "drug_reaction": {
+        "description": "Drug Reaction is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of drug reaction symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "macular degeneration": {
+        "description": "Macular Degeneration is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of macular degeneration symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "macular_degeneration": {
+        "description": "Macular Degeneration is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of macular degeneration symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "pneumonia": {
+        "description": "Pneumonia is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of pneumonia symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "vaginal cyst": {
+        "description": "Vaginal Cyst is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of vaginal cyst symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "vaginal_cyst": {
+        "description": "Vaginal Cyst is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of vaginal cyst symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "carpal tunnel syndrome": {
+        "description": "Carpal Tunnel Syndrome is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of carpal tunnel syndrome symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "carpal_tunnel_syndrome": {
+        "description": "Carpal Tunnel Syndrome is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of carpal tunnel syndrome symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "nose disorder": {
+        "description": "Nose Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of nose disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "nose_disorder": {
+        "description": "Nose Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of nose disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "dental caries": {
+        "description": "Dental Caries is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of dental caries symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "dental_caries": {
+        "description": "Dental Caries is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of dental caries symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "hypertensive heart disease": {
+        "description": "Hypertensive Heart Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of hypertensive heart disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "hypertensive_heart_disease": {
+        "description": "Hypertensive Heart Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of hypertensive heart disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "seasonal allergies (hay fever)": {
+        "description": "Seasonal Allergies (Hay Fever) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of seasonal allergies (hay fever) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "seasonal_allergies_(hay_fever)": {
+        "description": "Seasonal Allergies (Hay Fever) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of seasonal allergies (hay fever) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "fungal infection of the hair": {
+        "description": "Fungal Infection Of The Hair is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of fungal infection of the hair symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "fungal_infection_of_the_hair": {
+        "description": "Fungal Infection Of The Hair is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of fungal infection of the hair symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "rectal disorder": {
+        "description": "Rectal Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of rectal disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "rectal_disorder": {
+        "description": "Rectal Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of rectal disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "stye": {
+        "description": "Stye is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of stye symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "heart attack": {
+        "description": "Heart Attack is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of heart attack symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "heart_attack": {
+        "description": "Heart Attack is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of heart attack symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "obstructive sleep apnea (osa)": {
+        "description": "Obstructive Sleep Apnea (Osa) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of obstructive sleep apnea (osa) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "obstructive_sleep_apnea_(osa)": {
+        "description": "Obstructive Sleep Apnea (Osa) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of obstructive sleep apnea (osa) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "psoriasis": {
+        "description": "Psoriasis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of psoriasis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "arthritis of the hip": {
+        "description": "Arthritis Of The Hip is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of arthritis of the hip symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "arthritis_of_the_hip": {
+        "description": "Arthritis Of The Hip is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of arthritis of the hip symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "sickle cell crisis": {
+        "description": "Sickle Cell Crisis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of sickle cell crisis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "sickle_cell_crisis": {
+        "description": "Sickle Cell Crisis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of sickle cell crisis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "otitis externa (swimmer's ear)": {
+        "description": "Otitis Externa (Swimmer'S Ear) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of otitis externa (swimmer's ear) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "otitis_externa_(swimmer's_ear)": {
+        "description": "Otitis Externa (Swimmer'S Ear) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of otitis externa (swimmer's ear) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute bronchiolitis": {
+        "description": "Acute Bronchiolitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute bronchiolitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute_bronchiolitis": {
+        "description": "Acute Bronchiolitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute bronchiolitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "pyogenic skin infection": {
+        "description": "Pyogenic Skin Infection is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of pyogenic skin infection symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "pyogenic_skin_infection": {
+        "description": "Pyogenic Skin Infection is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of pyogenic skin infection symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "noninfectious gastroenteritis": {
+        "description": "Noninfectious Gastroenteritis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of noninfectious gastroenteritis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "noninfectious_gastroenteritis": {
+        "description": "Noninfectious Gastroenteritis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of noninfectious gastroenteritis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "benign prostatic hyperplasia (bph)": {
+        "description": "Benign Prostatic Hyperplasia (Bph) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of benign prostatic hyperplasia (bph) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "benign_prostatic_hyperplasia_(bph)": {
+        "description": "Benign Prostatic Hyperplasia (Bph) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of benign prostatic hyperplasia (bph) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "spinal stenosis": {
+        "description": "Spinal Stenosis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of spinal stenosis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "spinal_stenosis": {
+        "description": "Spinal Stenosis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of spinal stenosis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute bronchitis": {
+        "description": "Acute Bronchitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute bronchitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "acute_bronchitis": {
+        "description": "Acute Bronchitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of acute bronchitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "croup": {
+        "description": "Croup is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of croup symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "idiopathic excessive menstruation": {
+        "description": "Idiopathic Excessive Menstruation is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of idiopathic excessive menstruation symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "idiopathic_excessive_menstruation": {
+        "description": "Idiopathic Excessive Menstruation is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of idiopathic excessive menstruation symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "ear drum damage": {
+        "description": "Ear Drum Damage is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of ear drum damage symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "ear_drum_damage": {
+        "description": "Ear Drum Damage is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of ear drum damage symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "temporary or benign blood in urine": {
+        "description": "Temporary Or Benign Blood In Urine is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of temporary or benign blood in urine symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "temporary_or_benign_blood_in_urine": {
+        "description": "Temporary Or Benign Blood In Urine is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of temporary or benign blood in urine symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "common cold": {
+        "description": "Common Cold is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of common cold symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "common_cold": {
+        "description": "Common Cold is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of common cold symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "depression": {
+        "description": "A mood disorder causing persistent feelings of sadness, fatigue, and reduced interest in routine daily activities.",
+        "precautions": [
+            "Avoid social withdrawal and isolation",
+            "Maintain regular sleep-wake cycles",
+            "Avoid alcohol and self-medication"
+        ],
+        "remedies": [
+            "Morning sunlight exposure for 15-20 minutes",
+            "Regular light aerobic exercise or walking",
+            "Connecting regularly with supportive family and friends"
+        ],
+        "specialist": "Psychiatrist / Mental Health Counselor"
+    },
+    "idiopathic irregular menstrual cycle": {
+        "description": "Idiopathic Irregular Menstrual Cycle is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of idiopathic irregular menstrual cycle symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "idiopathic_irregular_menstrual_cycle": {
+        "description": "Idiopathic Irregular Menstrual Cycle is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of idiopathic irregular menstrual cycle symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "schizophrenia": {
+        "description": "Schizophrenia is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of schizophrenia symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "sepsis": {
+        "description": "Sepsis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of sepsis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "cholecystitis": {
+        "description": "Cholecystitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of cholecystitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "cystitis": {
+        "description": "Cystitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of cystitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "hemorrhoids": {
+        "description": "Hemorrhoids is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of hemorrhoids symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "contact dermatitis": {
+        "description": "Contact Dermatitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of contact dermatitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "contact_dermatitis": {
+        "description": "Contact Dermatitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of contact dermatitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "sinus bradycardia": {
+        "description": "Sinus Bradycardia is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of sinus bradycardia symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "sinus_bradycardia": {
+        "description": "Sinus Bradycardia is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of sinus bradycardia symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "pelvic inflammatory disease": {
+        "description": "Pelvic Inflammatory Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of pelvic inflammatory disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "pelvic_inflammatory_disease": {
+        "description": "Pelvic Inflammatory Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of pelvic inflammatory disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "liver disease": {
+        "description": "Liver Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of liver disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "liver_disease": {
+        "description": "Liver Disease is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of liver disease symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "chronic constipation": {
+        "description": "Chronic Constipation is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of chronic constipation symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "chronic_constipation": {
+        "description": "Chronic Constipation is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of chronic constipation symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "skin polyp": {
+        "description": "Skin Polyp is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of skin polyp symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "skin_polyp": {
+        "description": "Skin Polyp is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of skin polyp symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "brachial neuritis": {
+        "description": "Brachial Neuritis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of brachial neuritis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "brachial_neuritis": {
+        "description": "Brachial Neuritis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of brachial neuritis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "esophagitis": {
+        "description": "Esophagitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of esophagitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "diverticulitis": {
+        "description": "Diverticulitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of diverticulitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "sprain or strain": {
+        "description": "Sprain Or Strain is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of sprain or strain symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "sprain_or_strain": {
+        "description": "Sprain Or Strain is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of sprain or strain symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "idiopathic painful menstruation": {
+        "description": "Idiopathic Painful Menstruation is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of idiopathic painful menstruation symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "idiopathic_painful_menstruation": {
+        "description": "Idiopathic Painful Menstruation is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of idiopathic painful menstruation symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "eustachian tube dysfunction (ear disorder)": {
+        "description": "Eustachian Tube Dysfunction (Ear Disorder) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of eustachian tube dysfunction (ear disorder) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "eustachian_tube_dysfunction_(ear_disorder)": {
+        "description": "Eustachian Tube Dysfunction (Ear Disorder) is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of eustachian tube dysfunction (ear disorder) symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "appendicitis": {
+        "description": "Appendicitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of appendicitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "hyperemesis gravidarum": {
+        "description": "Hyperemesis Gravidarum is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of hyperemesis gravidarum symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "hyperemesis_gravidarum": {
+        "description": "Hyperemesis Gravidarum is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of hyperemesis gravidarum symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "urinary tract infection": {
+        "description": "Urinary Tract Infection is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of urinary tract infection symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "urinary_tract_infection": {
+        "description": "Urinary Tract Infection is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of urinary tract infection symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "peripheral nerve disorder": {
+        "description": "Peripheral Nerve Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of peripheral nerve disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "peripheral_nerve_disorder": {
+        "description": "Peripheral Nerve Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of peripheral nerve disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "sebaceous cyst": {
+        "description": "Sebaceous Cyst is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of sebaceous cyst symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "sebaceous_cyst": {
+        "description": "Sebaceous Cyst is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of sebaceous cyst symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "spontaneous abortion": {
+        "description": "Spontaneous Abortion is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of spontaneous abortion symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "spontaneous_abortion": {
+        "description": "Spontaneous Abortion is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of spontaneous abortion symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "gallstone": {
+        "description": "Gallstone is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of gallstone symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "multiple sclerosis": {
+        "description": "Multiple Sclerosis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of multiple sclerosis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "multiple_sclerosis": {
+        "description": "Multiple Sclerosis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of multiple sclerosis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "angina": {
+        "description": "Angina is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of angina symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "skin pigmentation disorder": {
+        "description": "Skin Pigmentation Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of skin pigmentation disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "skin_pigmentation_disorder": {
+        "description": "Skin Pigmentation Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of skin pigmentation disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "personality disorder": {
+        "description": "Personality Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of personality disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "personality_disorder": {
+        "description": "Personality Disorder is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of personality disorder symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "strep throat": {
+        "description": "Strep Throat is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of strep throat symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "strep_throat": {
+        "description": "Strep Throat is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of strep throat symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "developmental disability": {
+        "description": "Developmental Disability is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of developmental disability symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "developmental_disability": {
+        "description": "Developmental Disability is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of developmental disability symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "chronic back pain": {
+        "description": "Chronic Back Pain is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of chronic back pain symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "chronic_back_pain": {
+        "description": "Chronic Back Pain is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of chronic back pain symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "heart failure": {
+        "description": "Heart Failure is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of heart failure symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "heart_failure": {
+        "description": "Heart Failure is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of heart failure symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "conjunctivitis": {
+        "description": "Conjunctivitis is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of conjunctivitis symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "herniated disk": {
+        "description": "Herniated Disk is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of herniated disk symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "herniated_disk": {
+        "description": "Herniated Disk is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of herniated disk symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "diaper rash": {
+        "description": "Diaper Rash is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of diaper rash symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "diaper_rash": {
+        "description": "Diaper Rash is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of diaper rash symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    },
+    "eczema": {
+        "description": "Eczema is a medical condition identified in the dataset through specific combinations of binary symptom indicators.",
+        "precautions": [
+            "Monitor progression of eczema symptoms closely",
+            "Ensure proper hydration and adequate physical rest",
+            "Seek medical evaluation before starting any self-medication"
+        ],
+        "remedies": [
+            "Maintain a nutrient-dense, well-balanced diet",
+            "Ensure 7 to 9 hours of quality restorative sleep nightly",
+            "Avoid physical overexertion until symptoms resolve"
+        ],
+        "specialist": "General Physician / Relevant Specialist"
+    }
+}

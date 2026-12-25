@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HealthPredict - Model Analysis</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <div>
+                <h1 class="logo">HealthPredict</h1>
+                <p class="tagline">
+                    Machine Learning Based Health Prediction
+                </p>
+            </div>
+
+            <nav>
+                <a href="/"
+                   style="color:white; text-decoration:none; font-weight:bold;">
+                    Home
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+
+            <section class="hero">
+                <h2>Model Analysis</h2>
+                <p>
+                    Performance comparison of the four machine-learning
+                    models evaluated for HealthPredict.
+                </p>
+            </section>
+
+            <!-- Dataset Overview -->
+            <section class="card">
+                <h3>Dataset Overview</h3>
+
+                <div class="analysis-grid">
+
+                    <div class="analysis-stat">
+                        <h4>96,088</h4>
+                        <p>Total Records</p>
+                    </div>
+
+                    <div class="analysis-stat">
+                        <h4>230</h4>
+                        <p>Symptoms</p>
+                    </div>
+
+                    <div class="analysis-stat">
+                        <h4>100</h4>
+                        <p>Disease Classes</p>
+                    </div>
+
+                    <div class="analysis-stat">
+                        <h4>4</h4>
+                        <p>ML Models</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Model Comparison Table -->
+            <section class="card">
+                <h3>Model Performance Comparison</h3>
+
+                <p>
+                    The following metrics summarize the performance
+                    of the four evaluated models.
+                </p>
+
+                <div class="table-container">
+                    <table class="model-table">
+
+                        <thead>
+                            <tr>
+                                <th>Model</th>
+                                <th>Accuracy</th>
+                                <th>Precision</th>
+                                <th>Recall</th>
+                                <th>F1-Score</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Logistic Regression</td>
+                                <td>89.69%</td>
+                                <td>90.15%</td>
+                                <td>89.69%</td>
+                                <td>89.75%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Linear SVM</td>
+                                <td>89.44%</td>
+                                <td>90.12%</td>
+                                <td>89.44%</td>
+                                <td>89.56%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Decision Tree</td>
+                                <td>87.86%</td>
+                                <td>88.02%</td>
+                                <td>87.86%</td>
+                                <td>87.85%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Random Forest</td>
+                                <td>82.74%</td>
+                                <td>87.20%</td>
+                                <td>82.74%</td>
+                                <td>83.70%</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+            </section>
+
+            <!-- Accuracy Comparison -->
+            <section class="card">
+                <h3>Accuracy Comparison</h3>
+
+                <div class="metric-bar">
+                    <div class="metric-label">
+                        <span>Logistic Regression</span>
+                        <strong>89.69%</strong>
+                    </div>
+                    <div class="bar-background">
+                        <div class="bar-fill" style="width:89.69%;"></div>
+                    </div>
+                </div>
+
+                <div class="metric-bar">
+                    <div class="metric-label">
+                        <span>Linear SVM</span>
+                        <strong>89.44%</strong>
+                    </div>
+                    <div class="bar-background">
+                        <div class="bar-fill" style="width:89.44%;"></div>
+                    </div>
+                </div>
+
+                <div class="metric-bar">
+                    <div class="metric-label">
+                        <span>Decision Tree</span>
+                        <strong>87.86%</strong>
+                    </div>
+                    <div class="bar-background">
+                        <div class="bar-fill" style="width:87.86%;"></div>
+                    </div>
+                </div>
+
+                <div class="metric-bar">
+                    <div class="metric-label">
+                        <span>Random Forest</span>
+                        <strong>82.74%</strong>
+                    </div>
+                    <div class="bar-background">
+                        <div class="bar-fill" style="width:82.74%;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- F1-Score Comparison -->
+            <section class="card">
+                <h3>F1-Score Comparison</h3>
+
+                <div class="metric-bar">
+                    <div class="metric-label">
+                        <span>Logistic Regression</span>
+                        <strong>89.75%</strong>
+                    </div>
+                    <div class="bar-background">
+                        <div class="bar-fill" style="width:89.75%;"></div>
+                    </div>
+                </div>
+
+                <div class="metric-bar">
+                    <div class="metric-label">
+                        <span>Linear SVM</span>
+                        <strong>89.56%</strong>
+                    </div>
+                    <div class="bar-background">
+                        <div class="bar-fill" style="width:89.56%;"></div>
+                    </div>
+                </div>
+
+                <div class="metric-bar">
+                    <div class="metric-label">
+                        <span>Decision Tree</span>
+                        <strong>87.85%</strong>
+                    </div>
+                    <div class="bar-background">
+                        <div class="bar-fill" style="width:87.85%;"></div>
+                    </div>
+                </div>
+
+                <div class="metric-bar">
+                    <div class="metric-label">
+                        <span>Random Forest</span>
+                        <strong>83.70%</strong>
+                    </div>
+                    <div class="bar-background">
+                        <div class="bar-fill" style="width:83.70%;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Methodology -->
+            <section class="card">
+                <h3>Evaluation Methodology</h3>
+
+                <p>
+                    The models were evaluated using a train/test
+                    methodology designed to reduce symptom-pattern leakage.
+                </p>
+
+                <ul class="methodology-list">
+                    <li>
+                        Dataset records were divided into training
+                        and testing groups.
+                    </li>
+                    <li>
+                        Symptom-pattern groups were kept separate
+                        between training and testing.
+                    </li>
+                    <li>
+                        76,871 records were used for training.
+                    </li>
+                    <li>
+                        19,217 records were used for testing.
+                    </li>
+                    <li>
+                        The intended split keeps symptom-pattern
+                        groups separate between training and testing.
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Metric Explanations -->
+            <section class="card">
+                <h3>Understanding the Evaluation Metrics</h3>
+
+                <div class="metric-explanation">
+                    <h4>Accuracy</h4>
+                    <p>
+                        Measures the proportion of predictions
+                        that were correct across the test dataset.
+                    </p>
+                </div>
+
+                <div class="metric-explanation">
+                    <h4>Precision</h4>
+                    <p>
+                        Measures how often predictions for a
+                        particular class were correct.
+                    </p>
+                </div>
+
+                <div class="metric-explanation">
+                    <h4>Recall</h4>
+                    <p>
+                        Measures how many actual cases belonging
+                        to a class were identified by the model.
+                    </p>
+                </div>
+
+                <div class="metric-explanation">
+                    <h4>F1-Score</h4>
+                    <p>
+                        Combines precision and recall using
+                        their harmonic mean.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Navigation -->
+            <section class="card analysis-navigation">
+                <h3>Explore HealthPredict</h3>
+
+                <p>
+                    Return to the symptom prediction page
+                    to test the trained model.
+                </p>
+
+                <a href="/"
+                   class="predict-button"
+                   style="text-decoration:none; text-align:center;">
+                    Go to Symptom Prediction
+                </a>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>HealthPredict is an academic/research prototype.</p>
+        <p>This tool does not provide medical diagnosis.</p>
+    </footer>
+
+</body>
+</html>

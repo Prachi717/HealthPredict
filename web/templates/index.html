@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>HealthPredict</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <div class="container header-content">
+
+            <div>
+
+                <h1 class="logo">
+                    HealthPredict
+                </h1>
+
+                <p class="tagline">
+                    Machine Learning Based Health Prediction
+                </p>
+
+            </div>
+            <nav>
+
+    <a href="/analysis"
+       style="
+           color: white;
+           text-decoration: none;
+           font-weight: bold;
+       ">
+        Model Analysis
+    </a>
+
+</nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main Content -->
+
+    <main class="main">
+
+        <div class="container">
+
+            <section class="hero">
+
+                <h2>
+                    Symptom-Based Health Prediction
+                </h2>
+
+                <p>
+                    Select the symptoms you are experiencing
+                    to generate a possible condition.
+                </p>
+
+            </section>
+
+
+            <section class="card">
+
+                <h3>
+                    Select Your Symptoms
+                </h3>
+
+                <p>
+                    Choose all symptoms that apply to you.
+                </p>
+
+
+                <!-- Selected symptom counter -->
+
+                <p
+                    id="selectedCount"
+                    style="
+                        font-weight: bold;
+                        color: #0f766e;
+                        margin-top: 15px;
+                    "
+                >
+                    0 symptoms selected
+                </p>
+
+
+                <!-- Search box -->
+
+                <input
+                    type="text"
+                    id="symptomSearch"
+                    placeholder="Search for a symptom..."
+                    style="
+                        width: 100%;
+                        padding: 14px;
+                        margin-top: 10px;
+                        margin-bottom: 15px;
+                        border: 1px solid #d1d5db;
+                        border-radius: 8px;
+                        font-size: 16px;
+                    "
+                >
+
+
+                <!-- Control buttons -->
+
+                <div
+                    style="
+                        display: flex;
+                        gap: 10px;
+                        margin-bottom: 20px;
+                        flex-wrap: wrap;
+                    "
+                >
+
+                    <button
+                        type="button"
+                        id="selectVisibleButton"
+                        style="
+                            padding: 10px 18px;
+                            border: none;
+                            border-radius: 8px;
+                            background: #0f766e;
+                            color: white;
+                            font-size: 14px;
+                            cursor: pointer;
+                        "
+                    >
+                        Select Visible
+                    </button>
+
+
+                    <button
+                        type="button"
+                        id="clearVisibleButton"
+                        style="
+                            padding: 10px 18px;
+                            border: none;
+                            border-radius: 8px;
+                            background: #64748b;
+                            color: white;
+                            font-size: 14px;
+                            cursor: pointer;
+                        "
+                    >
+                        Clear Visible
+                    </button>
+
+
+                    <button
+                        type="button"
+                        id="clearButton"
+                        style="
+                            padding: 10px 18px;
+                            border: none;
+                            border-radius: 8px;
+                            background: #dc2626;
+                            color: white;
+                            font-size: 14px;
+                            cursor: pointer;
+                        "
+                    >
+                        Clear All
+                    </button>
+
+                </div>
+
+
+                <!-- Symptom Form -->
+
+                <form action="/predict"
+                      method="POST">
+
+
+                    <div class="symptom-grid">
+
+                        {% for symptom in symptoms %}
+
+                            <label class="symptom">
+
+                                <input
+                                    type="checkbox"
+                                    name="symptoms"
+                                    value="{{ symptom }}"
+                                >
+
+                                <span>
+                                    {{ symptom }}
+                                </span>
+
+                            </label>
+
+                        {% endfor %}
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="predict-button">
+
+                        Predict Possible Condition
+
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <p>
+            HealthPredict is an academic/research prototype.
+        </p>
+
+        <p>
+            This tool does not provide medical diagnosis.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        const searchBox =
+            document.getElementById("symptomSearch");
+
+        const symptomItems =
+            document.querySelectorAll(".symptom");
+
+        const checkboxes =
+            document.querySelectorAll(
+                'input[name="symptoms"]'
+            );
+
+        const selectedCount =
+            document.getElementById("selectedCount");
+
+        const selectVisibleButton =
+            document.getElementById(
+                "selectVisibleButton"
+            );
+
+        const clearVisibleButton =
+            document.getElementById(
+                "clearVisibleButton"
+            );
+
+        const clearButton =
+            document.getElementById(
+                "clearButton"
+            );
+
+
+        // Update selected symptom counter
+
+        function updateSelectedCount() {
+
+            let count = 0;
+
+
+            checkboxes.forEach(function (checkbox) {
+
+                if (checkbox.checked) {
+
+                    count++;
+
+                }
+
+            });
+
+
+            if (count === 1) {
+
+                selectedCount.textContent =
+                    "1 symptom selected";
+
+            } else {
+
+                selectedCount.textContent =
+                    count + " symptoms selected";
+
+            }
+
+        }
+
+
+        // Search symptoms
+
+        searchBox.addEventListener(
+            "input",
+            function () {
+
+                const searchText =
+                    searchBox.value.toLowerCase();
+
+
+                symptomItems.forEach(
+                    function (item) {
+
+                        const symptomName =
+                            item.textContent.toLowerCase();
+
+
+                        if (
+                            symptomName.includes(
+                                searchText
+                            )
+                        ) {
+
+                            item.style.display =
+                                "flex";
+
+                        } else {
+
+                            item.style.display =
+                                "none";
+
+                        }
+
+                    }
+                );
+
+            }
+        );
+
+
+        // Update counter when checkbox changes
+
+        checkboxes.forEach(
+            function (checkbox) {
+
+                checkbox.addEventListener(
+                    "change",
+                    updateSelectedCount
+                );
+
+            }
+        );
+
+
+        // Select all visible symptoms
+
+        selectVisibleButton.addEventListener(
+            "click",
+            function () {
+
+                symptomItems.forEach(
+                    function (item) {
+
+                        if (
+                            item.style.display !==
+                            "none"
+                        ) {
+
+                            const checkbox =
+                                item.querySelector(
+                                    'input[type="checkbox"]'
+                                );
+
+                            checkbox.checked = true;
+
+                        }
+
+                    }
+                );
+
+
+                updateSelectedCount();
+
+            }
+        );
+
+
+        // Clear visible symptoms
+
+        clearVisibleButton.addEventListener(
+            "click",
+            function () {
+
+                symptomItems.forEach(
+                    function (item) {
+
+                        if (
+                            item.style.display !==
+                            "none"
+                        ) {
+
+                            const checkbox =
+                                item.querySelector(
+                                    'input[type="checkbox"]'
+                                );
+
+                            checkbox.checked = false;
+
+                        }
+
+                    }
+                );
+
+
+                updateSelectedCount();
+
+            }
+        );
+
+
+        // Clear all symptoms
+
+        clearButton.addEventListener(
+            "click",
+            function () {
+
+                checkboxes.forEach(
+                    function (checkbox) {
+
+                        checkbox.checked = false;
+
+                    }
+                );
+
+
+                updateSelectedCount();
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>

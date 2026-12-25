@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results | HealthPredict</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <div>
+            <h1 class="logo">HealthPredict</h1>
+            <p class="tagline">Machine Learning Based Health Prediction</p>
+        </div>
+        <nav>
+            <a href="{{ url_for('index') }}" class="back-link" style="color: white; margin-top: 0;">Home</a> | 
+            <a href="{{ url_for('analysis') }}" class="back-link" style="color: white; margin-top: 0;">Model Analysis</a>
+        </nav>
+    </div>
+</header>
+
+<main class="main container">
+
+    <section class="hero">
+        <h2>Your Prediction Results</h2>
+        <p>Your selected symptoms have been processed by the machine-learning model.</p>
+    </section>
+
+    <!-- Primary Prediction Card -->
+    <section class="card result-card">
+        <h3>PREDICTED CONDITION</h3>
+        <div class="prediction">
+            {{ prediction | replace('_', ' ') | title if prediction else 'No Prediction Available' }}
+        </div>
+        <p style="color: #64748b;">
+            This is the highest-scoring condition predicted by the trained machine-learning model.
+        </p>
+    </section>
+
+    <!-- Condition Description & Specialist Card -->
+    {% if info %}
+    <section class="card">
+        <h3>About {{ prediction | replace('_', ' ') | title }}</h3>
+        <p style="color: #475569; line-height: 1.6;">{{ info.description }}</p>
+        <p style="color: #0f766e; font-weight: bold; margin-top: 12px;">
+            Consultation Recommended: <span style="color: #1f2937;">{{ info.specialist }}</span>
+        </p>
+    </section>
+
+    <!-- Precautions & Home Remedies Card -->
+    <section class="card">
+        <h3>Recommended Precautions & Home Remedies</h3>
+        
+        <div style="margin-bottom: 20px;">
+            <h4 style="color: #0f766e; margin-bottom: 8px;">Key Precautions:</h4>
+            <ul class="selected-list">
+                {% for item in info.precautions %}
+                    <li>{{ item }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div>
+            <h4 style="color: #0f766e; margin-bottom: 8px;">Home Remedies:</h4>
+            <ul class="selected-list">
+                {% for item in info.remedies %}
+                    <li>{{ item }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </section>
+    {% endif %}
+
+    <!-- Top 3 Probability Scores Card -->
+    <section class="card">
+        <h3>Top 3 Predicted Conditions</h3>
+        <p style="color: #64748b;">Calculated model confidence probabilities:</p>
+
+        {% if probabilities %}
+            {% for item in probabilities %}
+                <div class="metric-bar" style="margin-bottom: 12px;">
+                    <div class="metric-label" style="display: flex; justify-content: space-between; margin-bottom: 4px;">
+                        <span><strong>{{ item.disease | replace('_', ' ') | title }}</strong></span>
+                        <span>{{ item.percentage }}%</span>
+                    </div>
+                    <div class="bar-background" style="background: #e2e8f0; border-radius: 4px; height: 12px; width: 100%; overflow: hidden;">
+                        <div class="bar-fill" data-width="{{ item.percentage }}" style="background: #0f766e; height: 100%;"></div>
+                    </div>
+                </div>
+            {% endfor %}
+        {% else %}
+            <p>Probability scores are not available.</p>
+        {% endif %}
+    </section>
+
+    <!-- Selected Symptoms List Card -->
+    <section class="card">
+        <h3>Selected Symptoms</h3>
+        {% if symptoms %}
+            <ul class="selected-list">
+                {% for symptom in symptoms %}
+                    <li>{{ symptom | replace('_', ' ') | title }}</li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p>No symptoms selected.</p>
+        {% endif %}
+    </section>
+
+    <!-- Medical Disclaimer -->
+    <section class="disclaimer">
+        <h4 style="margin-top: 0;">⚠️ Important Medical Disclaimer</h4>
+        <p style="margin-bottom: 0;">
+            HealthPredict is an educational and research prototype.
+            Its predictions may be inaccurate and must not be used as a substitute for professional medical advice, diagnosis, or treatment.
+        </p>
+    </section>
+
+    <div style="text-align: center; margin-top: 20px;">
+        <a href="{{ url_for('index') }}" class="back-link">← Try Another Prediction</a>
+    </div>
+
+</main>
+
+<footer class="footer">
+    <p>HealthPredict | MCA Minor Project</p>
+    <p>Educational use only — not a medical diagnostic tool.</p>
+</footer>
+
+<script>
+    document.querySelectorAll('.bar-fill').forEach(bar => {
+        const width = bar.getAttribute('data-width');
+        if (width) {
+            bar.style.width = width + '%';
+        }
+    });
+</script>
+
+</body>
+</html>
