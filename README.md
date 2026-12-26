@@ -47,5 +47,5 @@ Four classification algorithms were trained and evaluated on the preprocessed sy
 3. Integrating multilingual and voice-based symptom input (Hindi/regional languages).
 4. ​Adding user authentication, database storage, downloadable PDF health reports, and nearby specialist booking.
 
-Disclaimer​
+## Disclaimer​
 This application is developed solely for educational and academic demonstration purposes as part of an MCA Minor Project. It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider regarding any medical concerns.
