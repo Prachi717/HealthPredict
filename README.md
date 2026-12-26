@@ -8,8 +8,8 @@ This project is developed as part of the Master of Computer Applications (MCA) a
 
 ## Features - 
 - **Real-Time Symptom Search & Selection:** Search, filter, and select multiple symptoms across **230 binary symptom features** with live selection counting and quick bulk Real-Time Symptom Search & Selection:** Search, filter, and select multiple symptoms across **230 binary symptom features** with live selection counting and quick bulk controls (*Select Visible / Clear All*). 
-- **Client-Side Form Validation:** Prevents empty submissions before sending requests to the backend. - 
-- **Top-3 Probability Ranking:** Displays the top three model-generated disease predictions along with visual confidence percentages using `predict_proba()`. - 
+- **Client-Side Form Validation:** Prevents empty submissions before sending requests to the backend. 
+- **Top-3 Probability Ranking:** Displays the top three model-generated disease predictions along with visual confidence percentages using `predict_proba()`. 
 - **Actionable Medical Guidance:** Uses a structured JSON knowledge base (`disease_info.json`) to display a condition overview, recommended specialist doctor, precautions, and basic home remedies for the predicted disease.  
 - **Selected Symptom Summary:** View all user-selected symptoms alongside the prediction results. 
 - **4-Model Performance Comparison:** Benchmark and compare **Logistic Regression**, **Linear SVM**, **Decision Tree**, and **Random Forest** classifiers using standard evaluation metrics (Accuracy, Precision, Recall, and F1-Score**). 
@@ -23,6 +23,7 @@ Four classification algorithms were trained and evaluated on the preprocessed sy
 | Linear SVM | 89.44% | 90.12% | 89.44% | 89.56% | Benchmarked | 
 | Decision Tree | 87.86% | 88.02% | 87.86% | 87.86% | Benchmarked | 
 | Random Forest | 82.74% | 87.20% | 82.74% | 83.70% | Benchmarked |
+
 *(Logistic Regression achieved the highest overall performance and was serialized for real-time web inference.)* 
 
 ## Technologies Used - 
