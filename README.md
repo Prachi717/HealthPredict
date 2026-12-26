@@ -27,7 +27,6 @@ Four classification algorithms were trained and evaluated on the preprocessed sy
 *(Logistic Regression achieved the highest overall performance and was serialized for real-time web inference.)* 
 
 ## Technologies Used - 
-
 **Programming Language:** Python 
 **Web Framework:** Flask (with Jinja2 templating) 
 **Machine Learning:** Scikit-learn, NumPy, Pandas, SciPy 
