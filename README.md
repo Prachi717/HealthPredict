@@ -42,7 +42,10 @@ Four classification algorithms were trained and evaluated on the preprocessed sy
 5. **Result Rendering:** Jinja2 renders the ranked predictions and guidance cards on the results page.
 
 ## Future Scope
-1. ​Adding symptom severity (Mild/Moderate/Severe) and duration weighting instead of binary (0/1) inputs.​
+1. ​Adding symptom severity (Mild/Moderate/Severe) and duration weighting instead of binary inputs.​
 2. Incorporating patient demographics (age, gender, medical history) for personalized predictions.​
 3. Integrating multilingual and voice-based symptom input (Hindi/regional languages).
 4. ​Adding user authentication, database storage, downloadable PDF health reports, and nearby specialist booking.
+
+Disclaimer​
+This application is developed solely for educational and academic demonstration purposes as part of an MCA Minor Project. It is not a substitute for professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare provider regarding any medical concerns.
