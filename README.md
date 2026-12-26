@@ -41,7 +41,7 @@ Four classification algorithms were trained and evaluated on the preprocessed sy
 4. **Guidance Lookup:** Flask queries `disease_info.json` to fetch the condition overview, specialist recommendation, precautions, and home remedies.
 5. **Result Rendering:** Jinja2 renders the ranked predictions and guidance cards on the results page.
 
-Future Scope
+## Future Scope
 1. ​Adding symptom severity (Mild/Moderate/Severe) and duration weighting instead of binary (0/1) inputs.​
 2. Incorporating patient demographics (age, gender, medical history) for personalized predictions.​
 3. Integrating multilingual and voice-based symptom input (Hindi/regional languages).
