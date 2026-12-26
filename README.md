@@ -17,12 +17,12 @@ This project is developed as part of the Master of Computer Applications (MCA) a
 
 ## Model Performance Summary 
 Four classification algorithms were trained and evaluated on the preprocessed symptom-disease dataset: 
-| Model | Accuracy | F1-Score | Role | 
-| :--- | :---: | :---: | :--- | 
-| **Logistic Regression** | **89.69%** | **89.75%** | **Selected Primary Model** | 
-| Random Forest | 82.74% | — | Benchmarked | 
-| Linear SVM | — | — | Benchmarked | 
-| Decision Tree | — | — | Benchmarked | 
+| Model | Accuracy | Precision | Recall | F1-Score | Role | 
+| :--- | :---: | :---: | :---: | :---: | :--- | 
+| **Logistic Regression** | **89.69%** | **90.15%** | **89.69%** | **89.75%** | **Selected Primary Model** | 
+| Linear SVM | 89.44% | 90.12% | 89.44% | 89.56% | Benchmarked | 
+| Decision Tree | 87.86% | 88.02% | 87.86% | 87.86% | Benchmarked | 
+| Random Forest | 82.74% | 87.20% | 82.74% | 83.70% | Benchmarked |
 *(Logistic Regression achieved the highest overall performance and was serialized for real-time web inference.)* 
 
 ## Technologies Used - 
